@@ -8,6 +8,7 @@
 .factorypath
 .springBeans
 .sts4-cache/
+.sonar/
 *.log
 .env
 .env.*
