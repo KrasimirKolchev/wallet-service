@@ -28,6 +28,7 @@
 
         <sonar.organization>krasimirkolchev</sonar.organization>
         <sonar.projectKey>KrasimirKolchev_wallet-service</sonar.projectKey>
+        <sonar.projectName>wallet-service</sonar.projectName>
         <sonar.coverage.jacoco.xmlReportPaths>
             target/site/jacoco-merged/jacoco.xml
         </sonar.coverage.jacoco.xmlReportPaths>
