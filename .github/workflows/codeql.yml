@@ -43,7 +43,7 @@ jobs:
           queries: security-extended
 
       - name: Build with Maven
-        run: mvn -B -ntp -DskipTests package
+        run: ./mvnw -B -ntp -DskipTests package
         env:
           GH_PACKAGES_USERNAME: ${{ github.actor }}
           GH_PACKAGES_TOKEN: ${{ secrets.GITHUB_TOKEN }}
