@@ -337,6 +337,30 @@
                         </configuration>
                     </execution>
 
+                    <!-- Enforce combined unit + integration test coverage -->
+                    <execution>
+                        <id>check-merged-coverage</id>
+                        <phase>verify</phase>
+                        <goals>
+                            <goal>check</goal>
+                        </goals>
+                        <configuration>
+                            <dataFile>${project.build.directory}/jacoco-merged.exec</dataFile>
+                            <rules>
+                                <rule>
+                                    <element>BUNDLE</element>
+                                    <limits>
+                                        <limit>
+                                            <counter>LINE</counter>
+                                            <value>COVEREDRATIO</value>
+                                            <minimum>0.70</minimum>
+                                        </limit>
+                                    </limits>
+                                </rule>
+                            </rules>
+                        </configuration>
+                    </execution>
+
                     <!-- Generate combined coverage report -->
                     <execution>
                         <id>report-merged</id>
